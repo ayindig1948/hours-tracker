@@ -1,0 +1,24 @@
+# .NET
+bin/
+obj/
+*.user
+.vs/
+TestResults/
+
+# SQLite data (never commit real hours)
+*.db
+*.db-shm
+*.db-wal
+
+# Built React app copied into the API for single deploys
+api/HoursTracker.Api/wwwroot/*
+!api/HoursTracker.Api/wwwroot/.gitkeep
+
+# Node / Vite
+node_modules/
+web/dist/
+web/.env
+web/.env.local
+*.log
+.DS_Store
+.wrangler/
