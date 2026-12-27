@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "api", "api", "{5D06981B-E6DF-473E-B882-852165CB7F2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HoursTracker.Api", "api\HoursTracker.Api\HoursTracker.Api.csproj", "{5640866F-E994-4B73-AF68-020E295C7302}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{6EB372DE-2DE8-41E9-A0C8-40061293B594}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HoursTracker.Tests", "tests\HoursTracker.Tests\HoursTracker.Tests.csproj", "{F304138D-2FAC-42E1-9BC8-81A92EB554BC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5640866F-E994-4B73-AF68-020E295C7302}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5640866F-E994-4B73-AF68-020E295C7302}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5640866F-E994-4B73-AF68-020E295C7302}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5640866F-E994-4B73-AF68-020E295C7302}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F304138D-2FAC-42E1-9BC8-81A92EB554BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F304138D-2FAC-42E1-9BC8-81A92EB554BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F304138D-2FAC-42E1-9BC8-81A92EB554BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F304138D-2FAC-42E1-9BC8-81A92EB554BC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{5640866F-E994-4B73-AF68-020E295C7302} = {5D06981B-E6DF-473E-B882-852165CB7F2F}
+		{F304138D-2FAC-42E1-9BC8-81A92EB554BC} = {6EB372DE-2DE8-41E9-A0C8-40061293B594}
+	EndGlobalSection
+EndGlobal
